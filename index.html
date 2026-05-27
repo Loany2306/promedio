@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>CALCULADORA DE PROMEDIOS</title>
+</head>
+<body>
+    <h1>CALCULADORA DE PROMEDIOS</h1>
+    <div>
+        <label>Nota 1:
+            <input placeholder="Ingrese la nota 1" type="text" id="nota1">
+        </label>
+        <br>
+        <label>Nota 1:
+            <input placeholder="Ingrese la nota 2" type="text" id="nota2">
+        </label>
+        <br>
+        <label>Nota 1:
+            <input placeholder="Ingrese la nota 3" type="text" id="nota3">
+        </label>
+        <br>
+
+        <button id="calcular">Calcular Promedio</button>
+        <br>
+    </div>
+
+    
+    <div id="popup" class="popup oculto">
+    <div class="popup-contenido">
+        <h2>Estado del Estudiante</h2>
+        <label>Estado: </label>
+        <p id="datos"></p>
+        <label>Promedio: </label>
+        <p id="resultado"></p>
+        <button id="btnCerrar">Cerrar</button>
+        </div>
+
+    </div>
+
+    <script src="renderer.js"></script>
+
+
+</body>
+</html>

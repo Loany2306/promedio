@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1f3f5;
+    color: #212529;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 18px;
+    font-size: 1.6rem;
+    letter-spacing: 0.04em;
+}
+
+div {
+    width: min(360px, 100%);
+    background: #ffffff;
+    padding: 28px 24px;
+    border-radius: 18px;
+    box-shadow: 0 16px 40px rgba(33, 37, 41, 0.08);
+    border: 1px solid #e9ecef;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    font-size: 0.95rem;
+    color: #495057;
+}
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-top: 8px;
+    font-size: 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 10px;
+    background-color: #f8f9fa;
+    color: #212529;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: #74c0fc;
+    box-shadow: 0 0 0 4px rgba(115, 177, 255, 0.18);
+}
+
+button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 12px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 12px;
+    background-color: #3b82f6;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.popup-contenido {
+    width: 100%;
+    max-width: 380px;
+    padding: 28px 26px;
+    background-color: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+    text-align: left;
+}
+
+.popup-contenido h2 {
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+.popup-contenido label {
+    margin-top: 16px;
+    font-size: 0.95rem;
+    color: #495057;
+}
+
+.popup-contenido p {
+    margin: 8px 0 0;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #212529;
+}
+
+.popup-contenido button {
+    width: 100%;
+    margin-top: 22px;
+    background-color: #0f766e;
+}
+
+.oculto {
+    display: none;
+}
